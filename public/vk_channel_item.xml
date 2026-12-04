@@ -94,7 +94,7 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LMGAE3G88T1005829</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -152,7 +152,7 @@
     <model>S9</model>
     <year>2026</year>
     <title>Gac S9 SX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJF3S80T1001133/0/full.webp?v=82a61bdac307</image_link>
+    <image_link>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJF3S80T1001133/0/full.webp?v=62881498120d</image_link>
     <price>6899000 RUB</price>
     <sale_price>6069000 RUB</sale_price>
     <min_price>6069000 RUB</min_price>
@@ -200,7 +200,7 @@
     <model>S9</model>
     <year>2026</year>
     <title>Gac S9 SX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJF3S87T1001453/0/full.webp?v=9029a1b18bdc</image_link>
+    <image_link>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJF3S87T1001453/0/full.webp?v=3cadbb763d2b</image_link>
     <price>6899000 RUB</price>
     <sale_price>6069000 RUB</sale_price>
     <min_price>6069000 RUB</min_price>
@@ -248,7 +248,7 @@
     <model>S9</model>
     <year>2026</year>
     <title>Gac S9 SX Premium 2026</title>
-    <image_link>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJF3S88T1001543/0/full.webp?v=5b4e1ecc8ba9</image_link>
+    <image_link>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJF3S88T1001543/0/full.webp?v=67859b99eba6</image_link>
     <price>6899000 RUB</price>
     <sale_price>6069000 RUB</sale_price>
     <min_price>6069000 RUB</min_price>
@@ -305,7 +305,7 @@
     <description>Автомобиль Gac GS8, II, GL, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Серый</exterior_color>
     <mileage>
-      <value>1</value>
+      <value>2</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
