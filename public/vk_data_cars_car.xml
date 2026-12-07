@@ -168,40 +168,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LMGAE3G89T1005421</unique_id>
-      <url>https://gac-samara.ru/cars/gac-gs4-20-at-231-hp-4wd-gl-white-2026/</url>
-      <mark_id>Gac</mark_id>
-      <folder_id>GS4</folder_id>
-      <year>2026</year>
-      <vin>LMGAE3G89T1005421</vin>
-      <price>3949000</price>
-      <sale_price>3269000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>680000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <run>1</run>
-      <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/0/full.webp?v=793c5e3c076b</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/1/full.webp?v=b97d5c880edf</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/2/full.webp?v=b9c1265262dd</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/3/full.webp?v=2702714c9adc</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/4/full.webp?v=541ba109f091</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/5/full.webp?v=23276d1d197a</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/6/full.webp?v=0a6367872320</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/7/full.webp?v=b1d72604e2f7</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/8/full.webp?v=05bbe64a1845</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/9/full.webp?v=d969ec7758e2</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/10/full.webp?v=27919eb1b9db</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/11/full.webp?v=609df03e16eb</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/12/full.webp?v=5a60948e6e0f</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGAE3G89T1005421/13/full.webp?v=62e117717d6d</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LMGJF3S80T1001133</unique_id>
       <url>https://gac-samara.ru/cars/gac-s9-15hyb-at-340-hp-4wd-sx-premium-white-2026/</url>
       <mark_id>Gac</mark_id>
@@ -216,7 +182,7 @@
       <color>белый</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>1</run>
+      <run>2</run>
       <description>Автомобиль Gac S9, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г., белый</description>
       <images>
         <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJF3S80T1001133/0/full.webp?v=62881498120d</image>
