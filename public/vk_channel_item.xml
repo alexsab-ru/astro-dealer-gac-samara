@@ -41,7 +41,7 @@
     <description>Автомобиль Gac GS4, GL, 2.0 AT (231 л.с.) 4WD, 2026 г.</description>
     <exterior_color>Серый</exterior_color>
     <mileage>
-      <value>1</value>
+      <value>2</value>
       <unit>KM</unit>
     </mileage>
     <body_style>suv</body_style>
@@ -430,7 +430,7 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LMGJU3G86T1065854</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
@@ -502,7 +502,7 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LMGJU3G8XT1065159</vin>
-    <availability>на заказ</availability>
+    <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
