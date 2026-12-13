@@ -591,39 +591,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LMGJU3G8XT1065159</unique_id>
-      <url>https://gac-samara.ru/cars/gac-gs8-ii-dragon-20-at-231-hp-4wd-gx-premium-black-2026/</url>
-      <mark_id>Gac</mark_id>
-      <folder_id>GS8, II</folder_id>
-      <year>2026</year>
-      <vin>LMGJU3G8XT1065159</vin>
-      <price>5349000</price>
-      <sale_price>4514000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>835000</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <run>1</run>
-      <description>Автомобиль Gac GS8, II, GX Premium, Dragon 2.0 AT (231 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G8XT1065159/0/full.webp?v=1d1ffd0f4c6f</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G8XT1065159/1/full.webp?v=287ec097a455</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G8XT1065159/2/full.webp?v=aba7a12d5188</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G8XT1065159/3/full.webp?v=557cbfc42324</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G8XT1065159/4/full.webp?v=3b85aea821b6</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G8XT1065159/5/full.webp?v=b5ac23afcb36</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G8XT1065159/6/full.webp?v=bec458a677b6</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G8XT1065159/7/full.webp?v=1588c1d93681</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G8XT1065159/8/full.webp?v=a2cc90e9df57</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G8XT1065159/9/full.webp?v=e871d01344a5</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G8XT1065159/10/full.webp?v=5c7870b8614a</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G8XT1065159/11/full.webp?v=c28019227ba5</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G8XT1065159/12/full.webp?v=708e48ae08b4</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LMGNC3S83T1002383</unique_id>
       <url>https://gac-samara.ru/cars/gac-s7-15hyb-at-340-hp-4wd-sx-premium-gray-2026/</url>
       <mark_id>Gac</mark_id>
