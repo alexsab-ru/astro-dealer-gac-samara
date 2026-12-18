@@ -2,25 +2,25 @@
   {
     "brand": "Gac",
     "model": "GS4",
-    "price": 3149000,
-    "benefit": 680000
+    "price": 3144000,
+    "benefit": 685000
   },
   {
     "brand": "Gac",
     "model": "GS8",
-    "price": 3789000,
-    "benefit": 835000
+    "price": 3784000,
+    "benefit": 840000
   },
   {
     "brand": "Gac",
     "model": "S7",
-    "price": 6099000,
-    "benefit": 300000
+    "price": 6049000,
+    "benefit": 350000
   },
   {
     "brand": "Gac",
     "model": "S9",
-    "price": 6009000,
-    "benefit": 890000
+    "price": 5989000,
+    "benefit": 910000
   }
 ]

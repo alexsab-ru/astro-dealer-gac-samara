@@ -67,8 +67,8 @@ ________________________________________________________________________________
 		<Price>3799000</Price>
 		<TradeinDiscount>200000</TradeinDiscount>
 		<CreditDiscount />
-		<InsuranceDiscount>50000</InsuranceDiscount>
-		<MaxDiscount>650000</MaxDiscount>
+		<InsuranceDiscount>55000</InsuranceDiscount>
+		<MaxDiscount>655000</MaxDiscount>
 		<Color>Черный</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGAE3G50T1005569/bccb3ddbd9a0cfc5021d5d0dc1f6870b.jpg" />
@@ -207,8 +207,8 @@ ________________________________________________________________________________
 		<Price>3949000</Price>
 		<TradeinDiscount>100000</TradeinDiscount>
 		<CreditDiscount>90000</CreditDiscount>
-		<InsuranceDiscount>50000</InsuranceDiscount>
-		<MaxDiscount>680000</MaxDiscount>
+		<InsuranceDiscount>55000</InsuranceDiscount>
+		<MaxDiscount>685000</MaxDiscount>
 		<Color>Серебряный</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGAE3G84T1006847/ce1b28cad68dd72d7ce7bd885d5ec608.jpg" />
@@ -353,8 +353,8 @@ ________________________________________________________________________________
 		<Price>3949000</Price>
 		<TradeinDiscount>100000</TradeinDiscount>
 		<CreditDiscount>90000</CreditDiscount>
-		<InsuranceDiscount>50000</InsuranceDiscount>
-		<MaxDiscount>680000</MaxDiscount>
+		<InsuranceDiscount>55000</InsuranceDiscount>
+		<MaxDiscount>685000</MaxDiscount>
 		<Color>Серый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGAE3G88T1005829/0b9e981136537b249510a806c50affb6.jpg" />
@@ -492,8 +492,8 @@ ________________________________________________________________________________
 		<Price>3949000</Price>
 		<TradeinDiscount>100000</TradeinDiscount>
 		<CreditDiscount>90000</CreditDiscount>
-		<InsuranceDiscount>50000</InsuranceDiscount>
-		<MaxDiscount>680000</MaxDiscount>
+		<InsuranceDiscount>55000</InsuranceDiscount>
+		<MaxDiscount>685000</MaxDiscount>
 		<Color>Серый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGAE3G81T1005882/d57721add273f54208d0f1a5db40d6b7.jpg" />
@@ -632,8 +632,8 @@ ________________________________________________________________________________
 		<Price>3949000</Price>
 		<TradeinDiscount>100000</TradeinDiscount>
 		<CreditDiscount>90000</CreditDiscount>
-		<InsuranceDiscount>50000</InsuranceDiscount>
-		<MaxDiscount>680000</MaxDiscount>
+		<InsuranceDiscount>55000</InsuranceDiscount>
+		<MaxDiscount>685000</MaxDiscount>
 		<Color>Черный</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGAE3G89T1004673/329ec284c40a8e63e8e04730c53feea3.jpg" />
@@ -735,8 +735,8 @@ _____________________________________________________________________________
 		<Price>4549000</Price>
 		<TradeinDiscount>150000</TradeinDiscount>
 		<CreditDiscount />
-		<InsuranceDiscount>50000</InsuranceDiscount>
-		<MaxDiscount>760000</MaxDiscount>
+		<InsuranceDiscount>55000</InsuranceDiscount>
+		<MaxDiscount>765000</MaxDiscount>
 		<Color>Белый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGJU3G5XT1068116/14c3856c8fbd54d92976e0c49ea7ed67.jpg" />
@@ -839,8 +839,8 @@ _____________________________________________________________________________
 		<Price>4549000</Price>
 		<TradeinDiscount>150000</TradeinDiscount>
 		<CreditDiscount />
-		<InsuranceDiscount>50000</InsuranceDiscount>
-		<MaxDiscount>760000</MaxDiscount>
+		<InsuranceDiscount>55000</InsuranceDiscount>
+		<MaxDiscount>765000</MaxDiscount>
 		<Color>Белый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGJU3G53T1068085/4c7f0835517c452f492915501a95b620.jpg" />
@@ -942,8 +942,8 @@ _____________________________________________________________________________
 		<Price>4549000</Price>
 		<TradeinDiscount>150000</TradeinDiscount>
 		<CreditDiscount />
-		<InsuranceDiscount>50000</InsuranceDiscount>
-		<MaxDiscount>760000</MaxDiscount>
+		<InsuranceDiscount>55000</InsuranceDiscount>
+		<MaxDiscount>765000</MaxDiscount>
 		<Color>Серый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGJU3G54T1067897/91f0e08ae167c2e441c4ccdf98c505c9.jpg" />
@@ -1045,7 +1045,7 @@ _____________________________________________________________________________
 		<TradeinDiscount>150000</TradeinDiscount>
 		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>810000</MaxDiscount>
+		<MaxDiscount>800000</MaxDiscount>
 		<Color>Черный</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGJU3G87T1064115/3a9ea9ac307aff3b3ee3d585842d2294.jpg" />
@@ -1147,7 +1147,7 @@ _____________________________________________________________________________
 		<TradeinDiscount>150000</TradeinDiscount>
 		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>835000</MaxDiscount>
+		<MaxDiscount>840000</MaxDiscount>
 		<Color>Белый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGJU3G83T1066959/636f689c80395c4940d3b69dda9106fe.jpg" />
@@ -1251,7 +1251,7 @@ _____________________________________________________________________________
 		<TradeinDiscount>150000</TradeinDiscount>
 		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>835000</MaxDiscount>
+		<MaxDiscount>840000</MaxDiscount>
 		<Color>Белый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGJU3G89T1066349/bb4cd03b60a77025f41e21be32508ef9.jpg" />
@@ -1353,7 +1353,7 @@ _____________________________________________________________________________
 		<TradeinDiscount>150000</TradeinDiscount>
 		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>835000</MaxDiscount>
+		<MaxDiscount>840000</MaxDiscount>
 		<Color>Черный</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGJU3G86T1065854/04a43aba84bf99153ab1e1afbde0b545.jpg" />
@@ -1458,7 +1458,7 @@ _____________________________________________________________________________
 		<TradeinDiscount>150000</TradeinDiscount>
 		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>835000</MaxDiscount>
+		<MaxDiscount>840000</MaxDiscount>
 		<Color>Черный</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGJU3G83T1065228/23bc0669b6f7de741fec635c9df969ba.jpeg" />
@@ -1549,7 +1549,7 @@ ________________________________________________________________________________
 		<TradeinDiscount>200000</TradeinDiscount>
 		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>300000</MaxDiscount>
+		<MaxDiscount>350000</MaxDiscount>
 		<Color>Серый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGNC3S83T1002383/fac01c195a288cf0e8f09a0c5cbe3fb8.jpg" />
@@ -1639,7 +1639,7 @@ ________________________________________________________________________________
 		<TradeinDiscount>200000</TradeinDiscount>
 		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>300000</MaxDiscount>
+		<MaxDiscount>350000</MaxDiscount>
 		<Color>Серый</Color>
 		<Images />
 		<Make>GAC</Make>
@@ -1716,7 +1716,7 @@ ________________________________________________________________________________
 		<TradeinDiscount>200000</TradeinDiscount>
 		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>890000</MaxDiscount>
+		<MaxDiscount>910000</MaxDiscount>
 		<Color>Белый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGJF3S87T1001453/7726b5e28085db5b77527108e22ff38c.jpg" />
@@ -1806,7 +1806,7 @@ ________________________________________________________________________________
 		<TradeinDiscount>200000</TradeinDiscount>
 		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>890000</MaxDiscount>
+		<MaxDiscount>910000</MaxDiscount>
 		<Color>Белый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGJF3S80T1001133/027b7fc883bd48b18cf5e6bb02768301.jpg" />
@@ -1895,7 +1895,7 @@ ________________________________________________________________________________
 		<TradeinDiscount>200000</TradeinDiscount>
 		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>890000</MaxDiscount>
+		<MaxDiscount>910000</MaxDiscount>
 		<Color>Белый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGJF3S88T1001543/4624d6c56048bce6761d5f7f89c3ad85.jpg" />
@@ -1986,7 +1986,7 @@ ________________________________________________________________________________
 		<TradeinDiscount>200000</TradeinDiscount>
 		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>890000</MaxDiscount>
+		<MaxDiscount>910000</MaxDiscount>
 		<Color>Черный</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LMGJF3S86T1001105/f3421856223ac8f783fca631d471ffd4.jpg" />
