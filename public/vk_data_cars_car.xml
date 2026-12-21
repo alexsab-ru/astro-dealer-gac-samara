@@ -244,7 +244,7 @@
       <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <run>2</run>
+      <run>14</run>
       <description>Автомобиль Gac S9, SX Premium, 1.5hyb AT (340 л.с.) 4WD, 2026 г., черный</description>
       <images>
         <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJF3S88T1000747/0/full.webp?v=d2766c3fb6dc</image>
@@ -324,38 +324,6 @@
         <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G53T1068085/10/full.webp?v=8480d061f54b</image>
         <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G53T1068085/11/full.webp?v=16c691a71200</image>
         <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G53T1068085/12/full.webp?v=0768ba91204f</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LMGJU3G54T1067897</unique_id>
-      <url>https://gac-samara.ru/cars/gac-gs8-ii-20-at-231-hp-4wd-gl-gray-2026/</url>
-      <mark_id>Gac</mark_id>
-      <folder_id>GS8, II</folder_id>
-      <year>2026</year>
-      <vin>LMGJU3G54T1067897</vin>
-      <price>4549000</price>
-      <sale_price>3784000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>765000</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <run>2</run>
-      <description>Автомобиль Gac GS8, II, GL, 2.0 AT (231 л.с.) 4WD, 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G54T1067897/0/full.webp?v=57b04a33470d</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G54T1067897/1/full.webp?v=bd2dddf058e3</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G54T1067897/2/full.webp?v=f04f4da618fe</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G54T1067897/3/full.webp?v=6251ea0ee220</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G54T1067897/4/full.webp?v=c7c252383349</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G54T1067897/5/full.webp?v=cab99fd7e2ff</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G54T1067897/6/full.webp?v=e32e70cd5bca</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G54T1067897/7/full.webp?v=b8102972d8f8</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G54T1067897/8/full.webp?v=b4d734f0a66d</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G54T1067897/9/full.webp?v=4664624f63b4</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G54T1067897/10/full.webp?v=6a907b11fbcd</image>
-        <image>https://img.upspace.ru/cars/gac-samara.ru/new/LMGJU3G54T1067897/11/full.webp?v=d502ea257ff2</image>
       </images>
     </car>
     <car>
